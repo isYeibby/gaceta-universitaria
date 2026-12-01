@@ -13,7 +13,8 @@ Proyecto académico de aprendizaje práctico enfocado en explorar y conectar ser
  ## Pendiente por implementar
 - [ ] **Amazon API Gateway:** Exposición unificada y segura de los endpoints de las funciones Lambda.
 - [ ] **CI/CD automatizado:** Pipeline de despliegue continuo (evaluando **GitHub Actions + AWS** o servicios nativos de AWS como **CodeBuild / CodePipeline**).
- ## Estructura general
+
+## Estructura general
 - `frontend/` — Interfaz web de la gaceta.
 - `lambdas/` — Funciones serverless empaquetadas por operación.
 - `buildspec-frontend.yml` / `buildspec-lambdas.yml` — Especificaciones de construcción y despliegue para AWS CodeBuild.
